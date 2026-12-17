@@ -1,0 +1,12 @@
+{
+  "task_uid": "MR-INFRA-07-CONTRACTS",
+  "hub_issue_number": 44,
+  "hub_issue_url": "https://github.com/WORLD-OF-METARANG/task-hub/issues/44",
+  "repo": "blockchain-abi",
+  "branch": "task/MR-INFRA-07-CONTRACTS",
+  "target_directory": "contracts/extensions/mr-infra-07-contracts",
+  "readme_path": "contracts/extensions/mr-infra-07-contracts/README.md",
+  "readme_existed_before": false,
+  "readme_sha256": "cdfc85911828ea9505ab6ff53f88c8e9c9fcc8b7b001d94cfa8cf51e5ae6262c",
+  "provisioned_at": "2026-12-17T11:14:21Z"
+}
