@@ -1,0 +1,31 @@
+{
+  "name": "@world-of-metarang/blockchain-abi",
+  "version": "1.1.0",
+  "description": "Canonical 11-Contract Arbitrum One ABI Registry & SHA-256 Deterministic Build Pipeline for WORLD-OF-METARANG",
+  "type": "module",
+  "license": "MIT",
+  "main": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs"
+    },
+    "./manifest": "./dist/index.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "node scripts/build-abi-registry.mjs",
+    "lint": "node scripts/build-abi-registry.mjs --check",
+    "typecheck": "node scripts/build-abi-registry.mjs --check",
+    "pretest": "npm run build",
+    "test": "node --test tests/abi-pipeline.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  }
+}

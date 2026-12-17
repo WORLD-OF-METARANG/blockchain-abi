@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.1.0",
+  "contractName": "CitizenLevelsPele",
+  "network": "arbitrum-one",
+  "chainId": 42161,
+  "sha256": "7a04420e0213abb5dce9994a26ea8863724daaf5ce9ba623093ff6b282c7d91b",
+  "functionCount": 1,
+  "eventCount": 0,
+  "errorCount": 0,
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "to",
+          "type": "address"
+        },
+        {
+          "internalType": "uint8",
+          "name": "level",
+          "type": "uint8"
+        }
+      ],
+      "name": "mintLevelKey",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ]
+}
