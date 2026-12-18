@@ -1,0 +1,36 @@
+{
+  "schema_version": "1.1.0",
+  "contractName": "CitizenLevelCore",
+  "network": "arbitrum-one",
+  "chainId": 42161,
+  "sha256": "044538cc21915b4185f73ec99b08f0941564325a41f2a71947e49ef76186b880",
+  "functionCount": 1,
+  "eventCount": 0,
+  "errorCount": 0,
+  "abi": [
+    {
+      "inputs": [
+        {
+          "internalType": "address",
+          "name": "to",
+          "type": "address"
+        },
+        {
+          "internalType": "uint8",
+          "name": "level",
+          "type": "uint8"
+        }
+      ],
+      "name": "mintLevelReward",
+      "outputs": [
+        {
+          "internalType": "uint256",
+          "name": "",
+          "type": "uint256"
+        }
+      ],
+      "stateMutability": "nonpayable",
+      "type": "function"
+    }
+  ]
+}
