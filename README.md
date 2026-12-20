@@ -1,15 +1,18 @@
 <!-- METARANG-7LANG-HEADER-START -->
-<div dir="ltr" lang="en-US" itemscope itemtype="https://schema.org/SoftwareSourceCode">
+<!-- METARANG-DOC-REV: 2026-12-20T20:34:06Z | d92c47581f6c -->
+<div itemscope itemtype="https://schema.org/SoftwareSourceCode">
   <meta itemprop="name" content="WORLD-OF-METARANG / blockchain-abi" />
   <meta itemprop="codeRepository" content="https://github.com/WORLD-OF-METARANG/blockchain-abi" />
   <meta itemprop="programmingLanguage" content="Node.js >=22 ESM (`scripts/build-abi-registry.mjs`, `dist/index.{json,mjs,d.ts}`, `node:test`), 11 Arbitrum One (`42161`) Contract ABIs" />
   <meta itemprop="version" content="AUDIT-v2026.12.19-R3" />
   <meta itemprop="inLanguage" content="en-US" />
+</div>
 
 ![Audit Version](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-audit-version.svg) ![40-Repo Readiness](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-stability.svg) ![8 Operational Flows](https://raw.githubusercontent.com/WORLD-OF-METARANG/audit-engine/main/badges/org-operational-flows.svg)
 
 **Official Languages (7/7):** [English](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/README.md) · [فارسی](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/docs/i18n/README.fa.md) · [العربية](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/docs/i18n/README.ar.md) · [Русский](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/docs/i18n/README.ru.md) · [简体中文](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/docs/i18n/README.zh.md) · [Türkçe](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/docs/i18n/README.tr.md) · [日本語](https://github.com/WORLD-OF-METARANG/blockchain-abi/blob/main/docs/i18n/README.ja.md)
-> **Governance Role (`blockchain-cryptography` · `REPO-036`):** Canonical Arbitrum One (`chainId: 42161`) ABI registry and deterministic SHA-256 build pipeline (`@world-of-metarang/blockchain-abi@1.1.0`, `REPO-036`) for **World of MetaRang**. Compiles `11` legacy `.abi`/`.json.txt` source files via `scripts/build-abi-registry.mjs` into normalized `dist/abis/*.abi.json`, typed ESM exports (`dist/index.mjs`, `dist/index.d.ts`), and `dist/index.json` (`bundle_sha256 = 19082e2373813c11d122093a71fabe70abaa42b3132d20bf883d9d459b62dbd4`, `2/2` `node --test` passing). Three-way forensic reconciliation across `blockchain-abi`, `shared-contracts`, `shared-sdk`, and live Stage-8a Solidity repos proved **2 HIGH parity defects**: (1) `SEC-ABI-01` — `PSCToken.abi.json` (`PSC_ABI.json.txt`) is actually a legacy `StepVestingWallet` ABI (`0/21` overlap with live `token-psc/src/ParadiseSupplyChain.sol`), `UniswapV3Liquidity.abi.json` (`LqABI.json.txt`) is a Uniswap **V2** Factory ABI (`createPair`/`getPair`, `0/7` overlap with Uniswap V3 `defi-uniswap-liquidity`), and `PSCTreasury`, `SupplyChainModule`, `MerkleAirdrop`, and `token-psd` are completely absent; (2) `SEC-ABI-02` — all `11/11` ABI ASTs match `shared-contracts/abis/*.abi.json` identically yet `0/11` SHA-256 digests match (`19082e23...` vs `cf221a91...`) due to compact JS `JSON.stringify` vs spaced Python `json.dumps` canonicalization drift, while `shared-sdk/src/contracts/abis.ts` omits `3/11` contracts (`CitizenLevelsPele`, `LevelAssets1155`, `LevelRewardNFTLegacy`).
+
+> **Architectural Role (`blockchain-cryptography` · `REPO-036`):** Metaverse-Rang-BlockChain-ABI is a comprehensive, production-grade repository containing ABIs, artifacts, and documentation for the entire 11-contract ecosystem developed for the Metaverse Rang and Paradise Supply Cha...
 <!-- METARANG-7LANG-HEADER-END -->
 
 # `WORLD-OF-METARANG / blockchain-abi` (Canonical 11-Contract Arbitrum One ABI Registry & 3-Way Parity Audit)
@@ -225,5 +228,3 @@ Every smart-contract, DeFi script, ABI, or documentation change across the 40-re
 - **Vault 3 (`repo-topology`):** `topology/agents-guides/blockchain-abi.GEMINI.md` (mirrored to root `GEMINI.md`)
 - **Vault 4 (`executive-specs`):** `architecture/dossiers/blockchain-cryptography/blockchain-abi-charter.md`
 - **Vault 5 (`metarang-media`):** `geo-dossiers/blockchain-abi.md` (`Schema.org/SoftwareSourceCode`)
-
-</div>
